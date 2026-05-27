@@ -1,0 +1,8 @@
+{
+  "name": "Pixel Quest",
+  "description": "A mobile-first retro pixel-art study and task manager featuring an animated startup screen, secure Google Sign-In, study notebook library, quest calendars, progress charts, and adventure learning pathways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
